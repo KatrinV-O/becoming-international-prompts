@@ -254,40 +254,89 @@ Be strict. If an opportunity is only weakly relevant, say so. If information is 
           <article class="prompt-card" data-prompt-card>
             <div class="prompt-card__header">
               <p class="prompt-card__kicker">Prompt 2</p>
-              <h3>Social media post generator</h3>
+              <h3>International talk positioning generator</h3>
               <p>
-                Create several versions of a social media post for a specific
-                company, audience and goal.
+                Turn your expertise into strong keynote, workshop and panel
+                topics that are relevant for international audiences.
               </p>
             </div>
 
-            <template data-template>You are an experienced social media strategist and copywriter. Create a {{channel}} post for {{company_name}} about {{topic}}. The target audience is {{target_audience}}. The goal of the post is {{goal}}. Use a {{tone}} tone of voice. Give me 3 different versions: a short version, a medium-length version, and a bolder sales-focused version. Also include 5 suitable headline or hook options.</template>
+            <template data-template>You are an international speaker strategist, conference programming advisor and positioning expert.
+
+Help me turn my expertise into compelling talk topics for international markets.
+
+My speaker profile:
+
+Main expertise/niche: {{niche}}
+Key experience or credibility: {{credibility}}
+Target audience: {{target_audience}}
+Industries I want to speak to: {{industries}}
+Countries or regions I want to target: {{target_regions}}
+Topics I already speak about: {{existing_topics}}
+Trends I want to connect my expertise to: {{trends}}
+Preferred format: {{format}}
+Desired positioning: {{positioning}}
+
+Create:
+
+10 keynote topic ideas
+10 workshop topic ideas
+5 panel discussion angles
+5 contrarian or provocative angles
+5 beginner-friendly educational angles
+5 premium executive-level angles
+
+For each idea, include:
+
+Talk title
+Short description
+Best-fit audience
+Why international organizers may care
+What makes the angle timely or relevant
+Difficulty level: beginner, intermediate or advanced
+Commercial potential: low, medium or high
+
+Then choose the top 5 strongest topics and explain why they have the best chance of getting accepted internationally.
+
+Be strategic. Avoid generic topics. Make the angles specific, timely and useful for event organizers.</template>
 
             <div class="prompt-card__body">
               <div class="variables-panel" aria-label="Editable prompt variables">
                 <div class="field">
-                  <label for="social-company-name">Company name</label>
-                  <textarea id="social-company-name" data-variable="company_name" rows="1" placeholder="e.g. Becoming International"></textarea>
+                  <label for="positioning-niche">Main expertise or niche</label>
+                  <textarea id="positioning-niche" data-variable="niche" rows="2" placeholder="e.g. AI strategy, digital marketing and international growth"></textarea>
                 </div>
                 <div class="field">
-                  <label for="social-channel">Channel</label>
-                  <textarea id="social-channel" data-variable="channel" rows="1" placeholder="e.g. LinkedIn"></textarea>
+                  <label for="positioning-credibility">Key experience or credibility</label>
+                  <textarea id="positioning-credibility" data-variable="credibility" rows="2" placeholder="e.g. 15 years training marketing teams across Europe"></textarea>
                 </div>
                 <div class="field">
-                  <label for="social-topic">Topic</label>
-                  <textarea id="social-topic" data-variable="topic" rows="1" placeholder="e.g. a new AI prompt guide"></textarea>
+                  <label for="positioning-target-audience">Target audience</label>
+                  <textarea id="positioning-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. executives, founders and senior marketing leaders"></textarea>
                 </div>
                 <div class="field">
-                  <label for="social-target-audience">Target audience</label>
-                  <textarea id="social-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. marketing managers in B2B companies"></textarea>
+                  <label for="positioning-industries">Industries</label>
+                  <textarea id="positioning-industries" data-variable="industries" rows="2" placeholder="e.g. SaaS, education, consulting and professional services"></textarea>
                 </div>
                 <div class="field">
-                  <label for="social-goal">Goal</label>
-                  <textarea id="social-goal" data-variable="goal" rows="2" placeholder="e.g. drive guide downloads and newsletter signups"></textarea>
+                  <label for="positioning-target-regions">Target countries or regions</label>
+                  <textarea id="positioning-target-regions" data-variable="target_regions" rows="2" placeholder="e.g. Europe, Nordics, UK, UAE and North America"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="positioning-existing-topics">Topics you already speak about</label>
+                  <textarea id="positioning-existing-topics" data-variable="existing_topics" rows="3" placeholder="e.g. AI tools for marketing, practical prompting, digital business growth"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="positioning-trends">Trends to connect your expertise to</label>
+                  <textarea id="positioning-trends" data-variable="trends" rows="3" placeholder="e.g. AI adoption, productivity, customer trust, human expertise in automated work"></textarea>
                 </div>
                 <div class="field">
-                  <label for="social-tone">Tone</label>
-                  <textarea id="social-tone" data-variable="tone" rows="1" placeholder="e.g. practical, confident and friendly"></textarea>
+                  <label for="positioning-format">Preferred format</label>
+                  <textarea id="positioning-format" data-variable="format" rows="1" placeholder="e.g. keynote, workshop and panel"></textarea>
+                </div>
+                <div class="field">
+                  <label for="positioning-positioning">Desired positioning</label>
+                  <textarea id="positioning-positioning" data-variable="positioning" rows="2" placeholder="e.g. practical international AI educator for growth-focused teams"></textarea>
                 </div>
               </div>
 
@@ -307,40 +356,91 @@ Be strict. If an opportunity is only weakly relevant, say so. If information is 
           <article class="prompt-card" data-prompt-card>
             <div class="prompt-card__header">
               <p class="prompt-card__kicker">Prompt 3</p>
-              <h3>Campaign angle generator</h3>
+              <h3>Speaker proposal writer</h3>
               <p>
-                Turn a product, service or offer into focused campaign angles
-                for a chosen audience and channel.
+                Create a complete conference proposal with a title, abstract,
+                learning outcomes and organizer-friendly positioning.
               </p>
             </div>
 
-            <template data-template>You are a senior marketing strategist. Develop 5 campaign angles for {{company_name}} promoting {{offer}} to {{target_audience}}. The main goal is {{goal}} and the primary channel is {{channel}}. Use a {{tone}} tone. For each angle, include a core message, emotional trigger, proof point, call to action, and one risk to avoid.</template>
+            <template data-template>You are an experienced conference proposal writer and speaker agent.
+
+Write a strong speaker proposal for an international event.
+
+Speaker and talk details:
+
+Speaker name: {{speaker_name}}
+Speaker expertise: {{expertise}}
+Event name or type: {{event_name}}
+Event audience: {{event_audience}}
+Talk topic: {{talk_topic}}
+Preferred format: {{format}}
+Session length: {{session_length}}
+Main audience problem: {{audience_problem}}
+Key promise or outcome: {{key_outcome}}
+Speaker credibility: {{credibility}}
+Tone: {{tone}}
+
+Create a complete speaker proposal that includes:
+
+10 strong talk title options
+A short session description, maximum 75 words
+A longer abstract, 150-250 words
+3-5 learning outcomes
+Who the session is for
+Why this topic matters now
+Why I am the right speaker
+A short organizer-facing pitch
+A more bold version of the proposal
+A more conservative/professional version of the proposal
+
+Make the proposal specific, credible and relevant for international event organizers. Avoid hype, vague claims and generic AI/business buzzwords unless they are clearly connected to the audience's real problems.</template>
 
             <div class="prompt-card__body">
               <div class="variables-panel" aria-label="Editable prompt variables">
                 <div class="field">
-                  <label for="campaign-company-name">Company name</label>
-                  <textarea id="campaign-company-name" data-variable="company_name" rows="1" placeholder="e.g. Becoming International"></textarea>
+                  <label for="proposal-speaker-name">Speaker name</label>
+                  <textarea id="proposal-speaker-name" data-variable="speaker_name" rows="1" placeholder="e.g. Katrin Vassiljeva-Ott"></textarea>
                 </div>
                 <div class="field">
-                  <label for="campaign-offer">Offer</label>
-                  <textarea id="campaign-offer" data-variable="offer" rows="2" placeholder="e.g. a strategy workshop for expert speakers"></textarea>
+                  <label for="proposal-expertise">Speaker expertise</label>
+                  <textarea id="proposal-expertise" data-variable="expertise" rows="2" placeholder="e.g. AI for marketing, speaker positioning and international growth"></textarea>
                 </div>
                 <div class="field">
-                  <label for="campaign-target-audience">Target audience</label>
-                  <textarea id="campaign-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. consultants who want more paid speaking opportunities"></textarea>
+                  <label for="proposal-event-name">Event name or type</label>
+                  <textarea id="proposal-event-name" data-variable="event_name" rows="1" placeholder="e.g. international marketing conference"></textarea>
                 </div>
                 <div class="field">
-                  <label for="campaign-goal">Goal</label>
-                  <textarea id="campaign-goal" data-variable="goal" rows="2" placeholder="e.g. generate qualified consultation requests"></textarea>
+                  <label for="proposal-event-audience">Event audience</label>
+                  <textarea id="proposal-event-audience" data-variable="event_audience" rows="2" placeholder="e.g. senior marketers, founders and business development leaders"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="proposal-talk-topic">Talk topic</label>
+                  <textarea id="proposal-talk-topic" data-variable="talk_topic" rows="2" placeholder="e.g. how marketing teams can use AI prompts without losing strategic thinking"></textarea>
                 </div>
                 <div class="field">
-                  <label for="campaign-channel">Channel</label>
-                  <textarea id="campaign-channel" data-variable="channel" rows="1" placeholder="e.g. email and LinkedIn"></textarea>
+                  <label for="proposal-format">Preferred format</label>
+                  <textarea id="proposal-format" data-variable="format" rows="1" placeholder="e.g. keynote, workshop or breakout session"></textarea>
                 </div>
                 <div class="field">
-                  <label for="campaign-tone">Tone</label>
-                  <textarea id="campaign-tone" data-variable="tone" rows="1" placeholder="e.g. premium, direct and helpful"></textarea>
+                  <label for="proposal-session-length">Session length</label>
+                  <textarea id="proposal-session-length" data-variable="session_length" rows="1" placeholder="e.g. 45 minutes"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="proposal-audience-problem">Main audience problem</label>
+                  <textarea id="proposal-audience-problem" data-variable="audience_problem" rows="3" placeholder="e.g. teams are experimenting with AI but struggle to turn it into useful marketing output"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="proposal-key-outcome">Key promise or outcome</label>
+                  <textarea id="proposal-key-outcome" data-variable="key_outcome" rows="2" placeholder="e.g. attendees leave with a practical prompt workflow they can use immediately"></textarea>
+                </div>
+                <div class="field">
+                  <label for="proposal-credibility">Speaker credibility</label>
+                  <textarea id="proposal-credibility" data-variable="credibility" rows="2" placeholder="e.g. trained hundreds of professionals and advised growth-focused teams"></textarea>
+                </div>
+                <div class="field">
+                  <label for="proposal-tone">Tone</label>
+                  <textarea id="proposal-tone" data-variable="tone" rows="1" placeholder="e.g. confident, practical and professional"></textarea>
                 </div>
               </div>
 
