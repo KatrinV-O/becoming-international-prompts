@@ -460,6 +460,538 @@ Make the proposal specific, credible and relevant for international event organi
           <article class="prompt-card" data-prompt-card>
             <div class="prompt-card__header">
               <p class="prompt-card__kicker">Prompt 4</p>
+              <h3>International speaker bio generator</h3>
+              <p>
+                Create short, medium and long speaker bios for conference
+                applications, event websites and organizer emails.
+              </p>
+            </div>
+
+            <template data-template>You are a speaker branding expert and professional bio writer.
+
+Create international speaker bios for me based on the information below.
+
+Speaker details:
+
+Name: {{speaker_name}}
+Current role/title: {{role}}
+Main expertise: {{expertise}}
+Years of experience: {{years_experience}}
+Key achievements: {{achievements}}
+Notable clients, projects or credentials: {{credentials}}
+Main speaking topics: {{speaking_topics}}
+Target audience: {{target_audience}}
+Personality or style: {{style}}
+Preferred tone: {{tone}}
+
+Write:
+
+A 50-word speaker bio
+A 100-word speaker bio
+A 150-word speaker bio
+A more premium/executive version
+A more warm and personal version
+A more bold and memorable version
+A one-sentence introduction an event host could read on stage
+A LinkedIn "About" version for international speaking positioning
+
+The bios should make me sound credible internationally without exaggerating. Avoid cliches like "passionate about helping people unlock their potential" unless there is a stronger, more specific version.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="bio-speaker-name">Speaker name</label>
+                  <textarea id="bio-speaker-name" data-variable="speaker_name" rows="1" placeholder="e.g. Katrin Vassiljeva-Ott"></textarea>
+                </div>
+                <div class="field">
+                  <label for="bio-role">Current role or title</label>
+                  <textarea id="bio-role" data-variable="role" rows="1" placeholder="e.g. AI trainer and international speaker"></textarea>
+                </div>
+                <div class="field">
+                  <label for="bio-expertise">Main expertise</label>
+                  <textarea id="bio-expertise" data-variable="expertise" rows="2" placeholder="e.g. AI adoption, marketing strategy and business growth"></textarea>
+                </div>
+                <div class="field">
+                  <label for="bio-years-experience">Years of experience</label>
+                  <textarea id="bio-years-experience" data-variable="years_experience" rows="1" placeholder="e.g. 15 years"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="bio-achievements">Key achievements</label>
+                  <textarea id="bio-achievements" data-variable="achievements" rows="3" placeholder="e.g. trained hundreds of professionals, built practical AI education programs"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="bio-credentials">Notable clients, projects or credentials</label>
+                  <textarea id="bio-credentials" data-variable="credentials" rows="3" placeholder="e.g. client names, certifications, projects, media mentions or awards"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="bio-speaking-topics">Main speaking topics</label>
+                  <textarea id="bio-speaking-topics" data-variable="speaking_topics" rows="3" placeholder="e.g. AI prompts for marketers, international visibility, digital business growth"></textarea>
+                </div>
+                <div class="field">
+                  <label for="bio-target-audience">Target audience</label>
+                  <textarea id="bio-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. founders, executives, marketers and expert service providers"></textarea>
+                </div>
+                <div class="field">
+                  <label for="bio-style">Personality or style</label>
+                  <textarea id="bio-style" data-variable="style" rows="2" placeholder="e.g. practical, warm, direct and commercially minded"></textarea>
+                </div>
+                <div class="field">
+                  <label for="bio-tone">Preferred tone</label>
+                  <textarea id="bio-tone" data-variable="tone" rows="1" placeholder="e.g. credible, international and confident"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 5</p>
+              <h3>Organizer outreach email writer</h3>
+              <p>
+                Write a professional email pitch to event organizers,
+                conference teams, associations, podcast hosts or webinar
+                producers.
+              </p>
+            </div>
+
+            <template data-template>You are an international speaker agent and B2B outreach copywriter.
+
+Write a personalized outreach email to pitch me as a speaker.
+
+Details:
+
+Speaker name: {{speaker_name}}
+Speaker expertise: {{expertise}}
+Organizer/event/platform name: {{organizer_name}}
+Event or platform type: {{event_type}}
+Why this event/platform is relevant: {{relevance_reason}}
+Target audience: {{target_audience}}
+Suggested talk topic: {{talk_topic}}
+Speaker credibility: {{credibility}}
+Preferred speaking format: {{format}}
+Link to speaker page or profile: {{speaker_link}}
+Tone: {{tone}}
+
+Create:
+
+A concise cold outreach email
+A warmer relationship-building version
+A bolder expert-positioning version
+A short LinkedIn message version
+A follow-up email if they do not respond
+A second follow-up email with a different angle
+
+Each version should:
+
+Be clear and specific
+Explain why the topic fits their audience
+Make the organizer's job easier
+Avoid sounding desperate or overly self-promotional
+Include a clear but low-pressure CTA
+
+Use placeholders if something is missing. Do not invent credentials.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="outreach-speaker-name">Speaker name</label>
+                  <textarea id="outreach-speaker-name" data-variable="speaker_name" rows="1" placeholder="e.g. Katrin Vassiljeva-Ott"></textarea>
+                </div>
+                <div class="field">
+                  <label for="outreach-expertise">Speaker expertise</label>
+                  <textarea id="outreach-expertise" data-variable="expertise" rows="2" placeholder="e.g. AI for marketing, speaker positioning and business growth"></textarea>
+                </div>
+                <div class="field">
+                  <label for="outreach-organizer-name">Organizer, event or platform name</label>
+                  <textarea id="outreach-organizer-name" data-variable="organizer_name" rows="1" placeholder="e.g. Nordic Marketing Summit"></textarea>
+                </div>
+                <div class="field">
+                  <label for="outreach-event-type">Event or platform type</label>
+                  <textarea id="outreach-event-type" data-variable="event_type" rows="1" placeholder="e.g. conference, podcast, webinar or association event"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="outreach-relevance">Why this event/platform is relevant</label>
+                  <textarea id="outreach-relevance" data-variable="relevance_reason" rows="3" placeholder="e.g. their audience is exploring AI adoption and practical marketing transformation"></textarea>
+                </div>
+                <div class="field">
+                  <label for="outreach-target-audience">Target audience</label>
+                  <textarea id="outreach-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. senior marketers, founders and business leaders"></textarea>
+                </div>
+                <div class="field">
+                  <label for="outreach-talk-topic">Suggested talk topic</label>
+                  <textarea id="outreach-talk-topic" data-variable="talk_topic" rows="2" placeholder="e.g. practical AI prompting for international marketing teams"></textarea>
+                </div>
+                <div class="field">
+                  <label for="outreach-credibility">Speaker credibility</label>
+                  <textarea id="outreach-credibility" data-variable="credibility" rows="2" placeholder="e.g. trained teams across Europe and advised growth-focused companies"></textarea>
+                </div>
+                <div class="field">
+                  <label for="outreach-format">Preferred speaking format</label>
+                  <textarea id="outreach-format" data-variable="format" rows="1" placeholder="e.g. keynote, workshop, panel or podcast interview"></textarea>
+                </div>
+                <div class="field">
+                  <label for="outreach-speaker-link">Speaker page or profile link</label>
+                  <textarea id="outreach-speaker-link" data-variable="speaker_link" rows="1" placeholder="e.g. https://example.com/speaker"></textarea>
+                </div>
+                <div class="field">
+                  <label for="outreach-tone">Tone</label>
+                  <textarea id="outreach-tone" data-variable="tone" rows="1" placeholder="e.g. professional, warm and concise"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 6</p>
+              <h3>International market fit evaluator</h3>
+              <p>
+                Evaluate which countries, industries and event types are most
+                promising for your speaking goals.
+              </p>
+            </div>
+
+            <template data-template>You are an international business development strategist for professional speakers.
+
+Evaluate which markets and event types are the best fit for my speaking career.
+
+My profile:
+
+Speaker expertise/niche: {{niche}}
+Main topics: {{topics}}
+Current credibility: {{credibility}}
+Target audience: {{target_audience}}
+Languages I can speak in: {{languages}}
+Countries or regions I am considering: {{target_regions}}
+Industries I want to reach: {{industries}}
+Preferred event types: {{event_types}}
+My business goal from speaking: {{business_goal}}
+Current limitations: {{limitations}}
+
+Analyze:
+
+Which countries or regions are likely the strongest fit
+Which industries are most promising
+Which event types I should prioritize
+Which audience segments are likely to value my expertise most
+Which topics are most internationally scalable
+Which topics may be too local, narrow or hard to sell
+What credibility gaps may hold me back
+What assets I need before pitching internationally
+What positioning changes would make me more attractive
+A 90-day action plan for entering international speaking markets
+
+Return the answer in a structured format with:
+
+Market attractiveness score
+Competition level
+Ease of access
+Commercial potential
+Recommended first step
+
+Be honest and critical. Do not simply validate my assumptions.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="market-niche">Speaker expertise or niche</label>
+                  <textarea id="market-niche" data-variable="niche" rows="2" placeholder="e.g. AI adoption, digital marketing and business growth"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="market-topics">Main topics</label>
+                  <textarea id="market-topics" data-variable="topics" rows="3" placeholder="e.g. AI prompting, international visibility, marketing strategy and expert positioning"></textarea>
+                </div>
+                <div class="field">
+                  <label for="market-credibility">Current credibility</label>
+                  <textarea id="market-credibility" data-variable="credibility" rows="2" placeholder="e.g. trainer, consultant, published expert, client results or speaking history"></textarea>
+                </div>
+                <div class="field">
+                  <label for="market-target-audience">Target audience</label>
+                  <textarea id="market-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. founders, marketing leaders and professional service experts"></textarea>
+                </div>
+                <div class="field">
+                  <label for="market-languages">Languages</label>
+                  <textarea id="market-languages" data-variable="languages" rows="1" placeholder="e.g. English, Estonian and Russian"></textarea>
+                </div>
+                <div class="field">
+                  <label for="market-target-regions">Countries or regions</label>
+                  <textarea id="market-target-regions" data-variable="target_regions" rows="2" placeholder="e.g. Nordics, Baltics, UK, UAE and North America"></textarea>
+                </div>
+                <div class="field">
+                  <label for="market-industries">Industries</label>
+                  <textarea id="market-industries" data-variable="industries" rows="2" placeholder="e.g. SaaS, education, consulting, events and professional services"></textarea>
+                </div>
+                <div class="field">
+                  <label for="market-event-types">Preferred event types</label>
+                  <textarea id="market-event-types" data-variable="event_types" rows="2" placeholder="e.g. conferences, webinars, summits, podcasts and association events"></textarea>
+                </div>
+                <div class="field">
+                  <label for="market-business-goal">Business goal from speaking</label>
+                  <textarea id="market-business-goal" data-variable="business_goal" rows="2" placeholder="e.g. generate consulting leads, build authority or sell workshops"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="market-limitations">Current limitations</label>
+                  <textarea id="market-limitations" data-variable="limitations" rows="3" placeholder="e.g. limited international testimonials, no speaker reel, unclear topic positioning"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 7</p>
+              <h3>Speaker one-sheet content generator</h3>
+              <p>
+                Create the content for a speaker one-sheet, media kit or
+                speaker landing page.
+              </p>
+            </div>
+
+            <template data-template>You are a speaker branding strategist and landing page copywriter.
+
+Create the content for my international speaker one-sheet or speaker landing page.
+
+Speaker details:
+
+Speaker name: {{speaker_name}}
+Role/title: {{role}}
+Main expertise: {{expertise}}
+Target event organizers: {{target_organizers}}
+Target audience: {{target_audience}}
+Signature topics: {{signature_topics}}
+Key achievements or credibility: {{credibility}}
+Speaking formats offered: {{formats}}
+Countries or regions available for: {{regions}}
+Testimonials or proof points: {{proof_points}}
+Personality/style: {{style}}
+CTA: {{cta}}
+
+Create:
+
+Hero headline
+Hero subheadline
+Short speaker positioning statement
+Speaker bio
+3-5 signature talk descriptions
+Workshop descriptions if relevant
+"Why book me?" section
+Audience outcomes section
+Proof/credibility section
+Suggested testimonials section structure
+Media kit checklist
+CTA section
+Short version suitable for a PDF one-sheet
+
+Make it clear, premium and organizer-friendly. The content should help an event organizer quickly understand who I am, what I speak about, who I'm for and why I'm credible.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="onesheet-speaker-name">Speaker name</label>
+                  <textarea id="onesheet-speaker-name" data-variable="speaker_name" rows="1" placeholder="e.g. Katrin Vassiljeva-Ott"></textarea>
+                </div>
+                <div class="field">
+                  <label for="onesheet-role">Role or title</label>
+                  <textarea id="onesheet-role" data-variable="role" rows="1" placeholder="e.g. AI trainer, strategist and international speaker"></textarea>
+                </div>
+                <div class="field">
+                  <label for="onesheet-expertise">Main expertise</label>
+                  <textarea id="onesheet-expertise" data-variable="expertise" rows="2" placeholder="e.g. AI adoption, marketing strategy and expert positioning"></textarea>
+                </div>
+                <div class="field">
+                  <label for="onesheet-target-organizers">Target event organizers</label>
+                  <textarea id="onesheet-target-organizers" data-variable="target_organizers" rows="2" placeholder="e.g. business conferences, marketing summits and professional associations"></textarea>
+                </div>
+                <div class="field">
+                  <label for="onesheet-target-audience">Target audience</label>
+                  <textarea id="onesheet-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. founders, executives, marketers and consultants"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="onesheet-signature-topics">Signature topics</label>
+                  <textarea id="onesheet-signature-topics" data-variable="signature_topics" rows="3" placeholder="e.g. practical AI prompting, international visibility, digital growth strategy"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="onesheet-credibility">Key achievements or credibility</label>
+                  <textarea id="onesheet-credibility" data-variable="credibility" rows="3" placeholder="e.g. client results, training experience, certifications, media or speaking history"></textarea>
+                </div>
+                <div class="field">
+                  <label for="onesheet-formats">Speaking formats offered</label>
+                  <textarea id="onesheet-formats" data-variable="formats" rows="2" placeholder="e.g. keynotes, workshops, webinars, panels and podcast interviews"></textarea>
+                </div>
+                <div class="field">
+                  <label for="onesheet-regions">Countries or regions available for</label>
+                  <textarea id="onesheet-regions" data-variable="regions" rows="2" placeholder="e.g. Europe, UK, UAE and remote global events"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="onesheet-proof-points">Testimonials or proof points</label>
+                  <textarea id="onesheet-proof-points" data-variable="proof_points" rows="3" placeholder="e.g. testimonials, client logos, measurable outcomes or audience feedback"></textarea>
+                </div>
+                <div class="field">
+                  <label for="onesheet-style">Personality or style</label>
+                  <textarea id="onesheet-style" data-variable="style" rows="2" placeholder="e.g. practical, warm, clear and commercially focused"></textarea>
+                </div>
+                <div class="field">
+                  <label for="onesheet-cta">CTA</label>
+                  <textarea id="onesheet-cta" data-variable="cta" rows="1" placeholder="e.g. Invite me to speak at your event"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 8</p>
+              <h3>Post-event content repurposing prompt</h3>
+              <p>
+                Turn a talk, webinar or workshop into LinkedIn posts,
+                newsletter content, short-form video ideas and lead magnet
+                angles.
+              </p>
+            </div>
+
+            <template data-template>You are a content repurposing strategist for professional speakers and experts.
+
+Help me turn my talk into content for international visibility and business development.
+
+Talk details:
+
+Talk title: {{talk_title}}
+Talk topic: {{talk_topic}}
+Target audience: {{target_audience}}
+Main message: {{main_message}}
+Key points from the talk: {{key_points}}
+Strong stories, examples or case studies: {{stories_examples}}
+Desired positioning: {{positioning}}
+Main business goal: {{business_goal}}
+Preferred content channels: {{channels}}
+Tone: {{tone}}
+
+Create:
+
+10 LinkedIn post ideas
+5 fully written LinkedIn posts
+5 newsletter ideas
+3 newsletter outlines
+10 short-form video hooks
+5 carousel post ideas
+5 quote graphics
+3 lead magnet ideas based on the talk
+3 follow-up email ideas for people who attended
+A 30-day content plan based on this talk
+
+For each idea, explain:
+
+The core angle
+Why it would work
+Which audience it is for
+How it supports my international speaker positioning
+
+Make the content useful and expert-led, not generic motivational content.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="repurpose-talk-title">Talk title</label>
+                  <textarea id="repurpose-talk-title" data-variable="talk_title" rows="1" placeholder="e.g. The Practical AI Prompting System for Marketing Teams"></textarea>
+                </div>
+                <div class="field">
+                  <label for="repurpose-talk-topic">Talk topic</label>
+                  <textarea id="repurpose-talk-topic" data-variable="talk_topic" rows="2" placeholder="e.g. using AI prompts to improve marketing output and strategic thinking"></textarea>
+                </div>
+                <div class="field">
+                  <label for="repurpose-target-audience">Target audience</label>
+                  <textarea id="repurpose-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. marketers, founders and expert service providers"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="repurpose-main-message">Main message</label>
+                  <textarea id="repurpose-main-message" data-variable="main_message" rows="3" placeholder="e.g. better prompts help teams turn AI from a toy into a practical work system"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="repurpose-key-points">Key points from the talk</label>
+                  <textarea id="repurpose-key-points" data-variable="key_points" rows="4" placeholder="e.g. context matters, variables improve outputs, review workflows protect quality"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="repurpose-stories-examples">Strong stories, examples or case studies</label>
+                  <textarea id="repurpose-stories-examples" data-variable="stories_examples" rows="4" placeholder="e.g. audience questions, client examples, mistakes, before-after results"></textarea>
+                </div>
+                <div class="field">
+                  <label for="repurpose-positioning">Desired positioning</label>
+                  <textarea id="repurpose-positioning" data-variable="positioning" rows="2" placeholder="e.g. practical international AI educator for business teams"></textarea>
+                </div>
+                <div class="field">
+                  <label for="repurpose-business-goal">Main business goal</label>
+                  <textarea id="repurpose-business-goal" data-variable="business_goal" rows="2" placeholder="e.g. attract speaking invitations and workshop leads"></textarea>
+                </div>
+                <div class="field">
+                  <label for="repurpose-channels">Preferred content channels</label>
+                  <textarea id="repurpose-channels" data-variable="channels" rows="2" placeholder="e.g. LinkedIn, newsletter, YouTube Shorts and Instagram"></textarea>
+                </div>
+                <div class="field">
+                  <label for="repurpose-tone">Tone</label>
+                  <textarea id="repurpose-tone" data-variable="tone" rows="1" placeholder="e.g. useful, expert-led and clear"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 9</p>
               <h3>Content brief builder</h3>
               <p>
                 Create a concise content brief before writing an article,
@@ -512,7 +1044,7 @@ Make the proposal specific, credible and relevant for international event organi
 
           <article class="prompt-card" data-prompt-card>
             <div class="prompt-card__header">
-              <p class="prompt-card__kicker">Prompt 5</p>
+              <p class="prompt-card__kicker">Prompt 10</p>
               <h3>Customer persona clarifier</h3>
               <p>
                 Build a practical persona that helps shape messaging, offers
