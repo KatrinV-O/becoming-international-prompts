@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ready-to-use AI prompts for better marketing work. Fill in the fields, preview the prompt, and copy it into your preferred LLM."
+    />
+    <title>AI Marketing Prompt Library | Becoming International</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand-link" href="#top" aria-label="Becoming International home">
+        <img
+          class="brand-logo"
+          src="public/brand/wordmark-dark.png"
+          alt="Becoming International"
+        />
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#how-to-use">How to use</a>
+        <a href="#prompts">Prompts</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <p class="eyebrow">Marketing prompt library</p>
+          <h1 id="hero-title">Ready-to-use AI prompts for better marketing work</h1>
+          <p class="hero__text">
+            Fill in a few details, copy the finished prompt, and use it in
+            ChatGPT, Claude, Gemini, or any other large language model.
+          </p>
+          <a class="button button--primary" href="#prompts">Browse prompts</a>
+        </div>
+        <div class="hero__notes" aria-label="Prompt workflow highlights">
+          <span>Brief</span>
+          <span>Context</span>
+          <span>Audience</span>
+          <span>Output</span>
+        </div>
+      </section>
+
+      <section class="section section--intro" id="how-to-use" aria-labelledby="how-title">
+        <div class="section-heading">
+          <p class="eyebrow">Simple workflow</p>
+          <h2 id="how-title">How to use these prompts</h2>
+          <p>
+            These templates help you turn a vague marketing task into a clear,
+            structured request that an AI tool can answer more reliably.
+          </p>
+        </div>
+
+        <div class="steps" aria-label="Prompt usage steps">
+          <article class="step-card">
+            <span class="step-card__number">1</span>
+            <h3>Choose the right task</h3>
+            <p>Choose a prompt that matches your task.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__number">2</span>
+            <h3>Add your details</h3>
+            <p>Fill in the editable fields inside the card.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__number">3</span>
+            <h3>Check the preview</h3>
+            <p>Review the generated prompt preview.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__number">4</span>
+            <h3>Copy and run it</h3>
+            <p>Click copy and paste the prompt into your preferred AI tool.</p>
+          </article>
+        </div>
+
+        <div class="use-note">
+          <strong>Tip:</strong>
+          Replace every placeholder with specific context. The more precise your
+          audience, goal, tone, channel and constraints are, the better the AI
+          output will be.
+        </div>
+      </section>
+
+      <section class="section section--prompts" id="prompts" aria-labelledby="prompt-title">
+        <div class="section-heading section-heading--center">
+          <p class="eyebrow">Copy-ready templates</p>
+          <h2 id="prompt-title">Prompt library</h2>
+          <p>
+            Edit the variables, review the final prompt, then copy it into
+            ChatGPT, Claude, Gemini or another LLM.
+          </p>
+        </div>
+
+        <div class="prompt-grid">
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 1</p>
+              <h3>Social media post generator</h3>
+              <p>
+                Create several versions of a social media post for a specific
+                company, audience and goal.
+              </p>
+            </div>
+
+            <template data-template>You are an experienced social media strategist and copywriter. Create a {{channel}} post for {{company_name}} about {{topic}}. The target audience is {{target_audience}}. The goal of the post is {{goal}}. Use a {{tone}} tone of voice. Give me 3 different versions: a short version, a medium-length version, and a bolder sales-focused version. Also include 5 suitable headline or hook options.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="social-company-name">Company name</label>
+                  <textarea id="social-company-name" data-variable="company_name" rows="1" placeholder="e.g. Becoming International"></textarea>
+                </div>
+                <div class="field">
+                  <label for="social-channel">Channel</label>
+                  <textarea id="social-channel" data-variable="channel" rows="1" placeholder="e.g. LinkedIn"></textarea>
+                </div>
+                <div class="field">
+                  <label for="social-topic">Topic</label>
+                  <textarea id="social-topic" data-variable="topic" rows="1" placeholder="e.g. a new AI prompt guide"></textarea>
+                </div>
+                <div class="field">
+                  <label for="social-target-audience">Target audience</label>
+                  <textarea id="social-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. marketing managers in B2B companies"></textarea>
+                </div>
+                <div class="field">
+                  <label for="social-goal">Goal</label>
+                  <textarea id="social-goal" data-variable="goal" rows="2" placeholder="e.g. drive guide downloads and newsletter signups"></textarea>
+                </div>
+                <div class="field">
+                  <label for="social-tone">Tone</label>
+                  <textarea id="social-tone" data-variable="tone" rows="1" placeholder="e.g. practical, confident and friendly"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 2</p>
+              <h3>Campaign angle generator</h3>
+              <p>
+                Turn a product, service or offer into focused campaign angles
+                for a chosen audience and channel.
+              </p>
+            </div>
+
+            <template data-template>You are a senior marketing strategist. Develop 5 campaign angles for {{company_name}} promoting {{offer}} to {{target_audience}}. The main goal is {{goal}} and the primary channel is {{channel}}. Use a {{tone}} tone. For each angle, include a core message, emotional trigger, proof point, call to action, and one risk to avoid.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="campaign-company-name">Company name</label>
+                  <textarea id="campaign-company-name" data-variable="company_name" rows="1" placeholder="e.g. Becoming International"></textarea>
+                </div>
+                <div class="field">
+                  <label for="campaign-offer">Offer</label>
+                  <textarea id="campaign-offer" data-variable="offer" rows="2" placeholder="e.g. a strategy workshop for expert speakers"></textarea>
+                </div>
+                <div class="field">
+                  <label for="campaign-target-audience">Target audience</label>
+                  <textarea id="campaign-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. consultants who want more paid speaking opportunities"></textarea>
+                </div>
+                <div class="field">
+                  <label for="campaign-goal">Goal</label>
+                  <textarea id="campaign-goal" data-variable="goal" rows="2" placeholder="e.g. generate qualified consultation requests"></textarea>
+                </div>
+                <div class="field">
+                  <label for="campaign-channel">Channel</label>
+                  <textarea id="campaign-channel" data-variable="channel" rows="1" placeholder="e.g. email and LinkedIn"></textarea>
+                </div>
+                <div class="field">
+                  <label for="campaign-tone">Tone</label>
+                  <textarea id="campaign-tone" data-variable="tone" rows="1" placeholder="e.g. premium, direct and helpful"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 3</p>
+              <h3>Content brief builder</h3>
+              <p>
+                Create a concise content brief before writing an article,
+                newsletter, video script or social post.
+              </p>
+            </div>
+
+            <template data-template>You are an expert content strategist. Build a content brief for {{company_name}} about {{topic}}. The content will be published on {{channel}} for {{target_audience}}. The business goal is {{goal}}. Use a {{tone}} tone. Include the main angle, target reader problem, key points, suggested structure, examples to include, CTA, and SEO or discoverability notes if relevant.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="brief-company-name">Company name</label>
+                  <textarea id="brief-company-name" data-variable="company_name" rows="1" placeholder="e.g. Becoming International"></textarea>
+                </div>
+                <div class="field">
+                  <label for="brief-topic">Topic</label>
+                  <textarea id="brief-topic" data-variable="topic" rows="2" placeholder="e.g. how to write better AI prompts for marketing"></textarea>
+                </div>
+                <div class="field">
+                  <label for="brief-channel">Channel</label>
+                  <textarea id="brief-channel" data-variable="channel" rows="1" placeholder="e.g. company blog"></textarea>
+                </div>
+                <div class="field">
+                  <label for="brief-target-audience">Target audience</label>
+                  <textarea id="brief-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. solo founders and small marketing teams"></textarea>
+                </div>
+                <div class="field">
+                  <label for="brief-goal">Goal</label>
+                  <textarea id="brief-goal" data-variable="goal" rows="2" placeholder="e.g. educate readers and encourage them to try the prompt library"></textarea>
+                </div>
+                <div class="field">
+                  <label for="brief-tone">Tone</label>
+                  <textarea id="brief-tone" data-variable="tone" rows="1" placeholder="e.g. clear, expert and encouraging"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 4</p>
+              <h3>Customer persona clarifier</h3>
+              <p>
+                Build a practical persona that helps shape messaging, offers
+                and content decisions.
+              </p>
+            </div>
+
+            <template data-template>You are a marketing researcher and positioning strategist. Create a detailed customer persona for {{company_name}} selling {{product_or_service}} in {{market}}. The audience segment is {{target_audience}} and the marketing goal is {{goal}}. Include pains, desired outcomes, buying triggers, objections, decision criteria, preferred channels, messaging themes, and 10 customer-language phrases this audience might use.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="persona-company-name">Company name</label>
+                  <textarea id="persona-company-name" data-variable="company_name" rows="1" placeholder="e.g. Becoming International"></textarea>
+                </div>
+                <div class="field">
+                  <label for="persona-product">Product or service</label>
+                  <textarea id="persona-product" data-variable="product_or_service" rows="2" placeholder="e.g. personal brand and speaking strategy support"></textarea>
+                </div>
+                <div class="field">
+                  <label for="persona-market">Market</label>
+                  <textarea id="persona-market" data-variable="market" rows="1" placeholder="e.g. European B2B expert services"></textarea>
+                </div>
+                <div class="field">
+                  <label for="persona-target-audience">Target audience</label>
+                  <textarea id="persona-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. experienced consultants ready to become recognized speakers"></textarea>
+                </div>
+                <div class="field">
+                  <label for="persona-goal">Goal</label>
+                  <textarea id="persona-goal" data-variable="goal" rows="2" placeholder="e.g. improve landing page messaging and offer clarity"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--faq" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions before you copy</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Can I use these prompts in any AI tool?</summary>
+            <p>
+              Yes. You can copy the finished prompt and use it in ChatGPT,
+              Claude, Gemini or another LLM.
+            </p>
+          </details>
+          <details>
+            <summary>What should I write into the fields?</summary>
+            <p>
+              Be specific. The better your input, the more useful the AI output
+              will be. Add your audience, goal, context, tone and constraints
+              whenever possible.
+            </p>
+          </details>
+          <details>
+            <summary>Can I edit the final prompt before copying?</summary>
+            <p>
+              The fields update the preview automatically. You can adjust the
+              input fields until the final prompt looks right, then copy it.
+            </p>
+          </details>
+          <details>
+            <summary>Why do some placeholders stay visible?</summary>
+            <p>
+              If a field is empty, the preview keeps the placeholder visible so
+              you can see what information is still missing.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img
+        class="footer-logo"
+        src="public/brand/wordmark-light.png"
+        alt="Becoming International"
+      />
+      <p>&copy; 2026 Becoming International. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
