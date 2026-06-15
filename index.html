@@ -101,6 +101,159 @@
           <article class="prompt-card" data-prompt-card>
             <div class="prompt-card__header">
               <p class="prompt-card__kicker">Prompt 1</p>
+              <h3>International speaking opportunity finder</h3>
+              <p>
+                Find relevant international speaking opportunities, calls for
+                speakers, calls for papers, conferences, panels, summits,
+                podcasts and webinars based on your niche, topics, target
+                markets and availability.
+              </p>
+            </div>
+
+            <template data-template>You are an expert international speaker agent, conference researcher and business development strategist.
+
+Your task is to find relevant speaking opportunities for me based on the details below.
+
+My speaker profile:
+
+* Name: {{speaker_name}}
+* Main expertise/niche: {{niche}}
+* Key topics I can speak about: {{topics}}
+* Target audience I want to reach: {{target_audience}}
+* Preferred event types: {{event_types}}
+* Target countries or regions: {{target_regions}}
+* Languages I can present in: {{languages}}
+* Preferred format: {{format}}
+* Availability/date range: {{date_range}}
+* Minimum opportunity quality level: {{quality_level}}
+* Paid, unpaid or both: {{paid_preference}}
+
+Search for current and upcoming opportunities such as:
+
+* call for speakers
+* call for papers
+* speaker submissions
+* conference CFPs
+* panel opportunities
+* industry summits
+* webinars
+* podcasts accepting guests
+* association events
+* startup, marketing, technology, AI, business or niche-specific events
+
+Important research rules:
+
+1. Use live web research if available.
+2. Do not invent opportunities.
+3. Only include opportunities with a working source link.
+4. Prioritize opportunities with clear speaker submission pages, CFP deadlines or organizer contact information.
+5. Check that the opportunity is relevant to my niche, topics and target audience.
+6. Prefer international events where external speakers are realistic.
+7. Exclude events where the deadline has clearly passed, unless the event is recurring and likely useful for future monitoring.
+8. Include both obvious opportunities and less obvious niche opportunities.
+
+Search query ideas to use:
+
+* "call for speakers" + {{niche}} + {{target_regions}}
+* "speaker submissions" + {{topics}}
+* "call for papers" + {{topics}} + conference
+* "CFP" + {{niche}} + {{date_range}}
+* "submit a talk" + {{topics}}
+* "become a speaker" + {{niche}} conference
+* "guest speaker" + {{target_audience}} webinar
+* "podcast guest" + {{niche}}
+* "panel speakers wanted" + {{topics}}
+
+Return the results in a table with these columns:
+
+1. Opportunity name
+2. Event or platform type
+3. Country / region
+4. Date or estimated timing
+5. Submission deadline
+6. Topic fit
+7. Audience fit
+8. Paid / unpaid / unknown
+9. Why this is relevant for me
+10. Recommended talk angle
+11. Application link or contact link
+12. Priority score from 1-10
+
+After the table, give me:
+
+* Top 5 highest-priority opportunities
+* Suggested talk titles for each of the top 5
+* A short application strategy
+* Search terms I should monitor monthly
+* Websites or platforms I should bookmark
+* Any gaps in my speaker positioning that may reduce my chances
+
+Be strict. If an opportunity is only weakly relevant, say so. If information is missing, mark it as "unknown" instead of guessing.</template>
+
+            <div class="prompt-card__body">
+              <div class="variables-panel" aria-label="Editable prompt variables">
+                <div class="field">
+                  <label for="speaking-speaker-name">Speaker name</label>
+                  <textarea id="speaking-speaker-name" data-variable="speaker_name" rows="1" placeholder="e.g. Katrin Vassiljeva-Ott"></textarea>
+                </div>
+                <div class="field">
+                  <label for="speaking-niche">Main expertise or niche</label>
+                  <textarea id="speaking-niche" data-variable="niche" rows="2" placeholder="e.g. AI adoption, digital marketing and business growth"></textarea>
+                </div>
+                <div class="field field--wide">
+                  <label for="speaking-topics">Key topics</label>
+                  <textarea id="speaking-topics" data-variable="topics" rows="3" placeholder="e.g. AI for marketing teams, speaker positioning, international growth"></textarea>
+                </div>
+                <div class="field">
+                  <label for="speaking-target-audience">Target audience</label>
+                  <textarea id="speaking-target-audience" data-variable="target_audience" rows="2" placeholder="e.g. founders, marketers, consultants and business leaders"></textarea>
+                </div>
+                <div class="field">
+                  <label for="speaking-event-types">Preferred event types</label>
+                  <textarea id="speaking-event-types" data-variable="event_types" rows="2" placeholder="e.g. conferences, summits, webinars, podcasts and panels"></textarea>
+                </div>
+                <div class="field">
+                  <label for="speaking-target-regions">Target countries or regions</label>
+                  <textarea id="speaking-target-regions" data-variable="target_regions" rows="2" placeholder="e.g. Europe, Nordics, UK, UAE and North America"></textarea>
+                </div>
+                <div class="field">
+                  <label for="speaking-languages">Presentation languages</label>
+                  <textarea id="speaking-languages" data-variable="languages" rows="1" placeholder="e.g. English, Estonian and Russian"></textarea>
+                </div>
+                <div class="field">
+                  <label for="speaking-format">Preferred format</label>
+                  <textarea id="speaking-format" data-variable="format" rows="1" placeholder="e.g. keynote, workshop, panel or podcast interview"></textarea>
+                </div>
+                <div class="field">
+                  <label for="speaking-date-range">Availability or date range</label>
+                  <textarea id="speaking-date-range" data-variable="date_range" rows="1" placeholder="e.g. September 2026 to March 2027"></textarea>
+                </div>
+                <div class="field">
+                  <label for="speaking-quality-level">Minimum opportunity quality level</label>
+                  <textarea id="speaking-quality-level" data-variable="quality_level" rows="1" placeholder="e.g. established events with professional audiences"></textarea>
+                </div>
+                <div class="field">
+                  <label for="speaking-paid-preference">Paid, unpaid or both</label>
+                  <textarea id="speaking-paid-preference" data-variable="paid_preference" rows="1" placeholder="e.g. paid preferred, unpaid considered for high-value exposure"></textarea>
+                </div>
+              </div>
+
+              <div class="preview-panel">
+                <div class="preview-panel__topline">
+                  <span>Final prompt preview</span>
+                  <span class="preview-panel__badge">Live</span>
+                </div>
+                <pre class="prompt-preview" data-preview aria-live="polite" tabindex="0"></pre>
+                <button class="button button--copy" type="button" data-copy-button>
+                  Copy prompt
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="prompt-card" data-prompt-card>
+            <div class="prompt-card__header">
+              <p class="prompt-card__kicker">Prompt 2</p>
               <h3>Social media post generator</h3>
               <p>
                 Create several versions of a social media post for a specific
@@ -153,7 +306,7 @@
 
           <article class="prompt-card" data-prompt-card>
             <div class="prompt-card__header">
-              <p class="prompt-card__kicker">Prompt 2</p>
+              <p class="prompt-card__kicker">Prompt 3</p>
               <h3>Campaign angle generator</h3>
               <p>
                 Turn a product, service or offer into focused campaign angles
@@ -206,7 +359,7 @@
 
           <article class="prompt-card" data-prompt-card>
             <div class="prompt-card__header">
-              <p class="prompt-card__kicker">Prompt 3</p>
+              <p class="prompt-card__kicker">Prompt 4</p>
               <h3>Content brief builder</h3>
               <p>
                 Create a concise content brief before writing an article,
@@ -259,7 +412,7 @@
 
           <article class="prompt-card" data-prompt-card>
             <div class="prompt-card__header">
-              <p class="prompt-card__kicker">Prompt 4</p>
+              <p class="prompt-card__kicker">Prompt 5</p>
               <h3>Customer persona clarifier</h3>
               <p>
                 Build a practical persona that helps shape messaging, offers
@@ -344,6 +497,40 @@
               you can see what information is still missing.
             </p>
           </details>
+        </div>
+      </section>
+
+      <section class="section section--suggestions" aria-labelledby="suggestions-title">
+        <div class="suggestion-card">
+          <div class="suggestion-card__copy">
+            <p class="eyebrow">Improve this library</p>
+            <h2 id="suggestions-title">Suggest a prompt or improvement</h2>
+            <p>
+              Share what would make this library more useful. Your email app
+              will open with the message prefilled for Katrin.
+            </p>
+          </div>
+
+          <form class="suggestion-form" data-suggestion-form>
+            <div class="field">
+              <label for="suggestion-name">Your name</label>
+              <textarea id="suggestion-name" data-suggestion-name rows="1" placeholder="e.g. Maria"></textarea>
+            </div>
+            <div class="field">
+              <label for="suggestion-email">Your email</label>
+              <textarea id="suggestion-email" data-suggestion-email rows="1" placeholder="e.g. maria@example.com"></textarea>
+            </div>
+            <div class="field field--wide">
+              <label for="suggestion-message">Improvement suggestion</label>
+              <textarea id="suggestion-message" data-suggestion-message rows="4" required placeholder="Describe the prompt, topic, workflow or feature you would like to see next."></textarea>
+            </div>
+            <button class="button button--primary" type="submit">
+              Email suggestion
+            </button>
+            <p class="form-note" data-suggestion-status aria-live="polite">
+              Required: improvement suggestion.
+            </p>
+          </form>
         </div>
       </section>
     </main>

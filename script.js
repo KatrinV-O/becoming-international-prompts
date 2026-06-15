@@ -144,5 +144,76 @@
     updateCard(card);
   }
 
+  function initializeSuggestionForm() {
+    const form = document.querySelector("[data-suggestion-form]");
+    if (!form) return;
+
+    const nameField = form.querySelector("[data-suggestion-name]");
+    const emailField = form.querySelector("[data-suggestion-email]");
+    const messageField = form.querySelector("[data-suggestion-message]");
+    const status = form.querySelector("[data-suggestion-status]");
+
+    form.querySelectorAll("textarea").forEach((field) => {
+      resizeTextarea(field);
+      field.addEventListener("input", () => {
+        resizeTextarea(field);
+
+        if (status) {
+          status.classList.remove("is-error");
+
+          if (messageField && messageField.value.trim()) {
+            status.textContent = "Ready to email your suggestion.";
+            status.classList.add("is-ready");
+          } else {
+            status.textContent = "Required: improvement suggestion.";
+            status.classList.remove("is-ready");
+          }
+        }
+      });
+    });
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const suggestion = messageField ? messageField.value.trim() : "";
+
+      if (!suggestion) {
+        if (status) {
+          status.textContent = "Please add an improvement suggestion before emailing.";
+          status.classList.add("is-error");
+          status.classList.remove("is-ready");
+        }
+
+        if (messageField) {
+          messageField.focus();
+        }
+
+        return;
+      }
+
+      const name = nameField && nameField.value.trim() ? nameField.value.trim() : "Not provided";
+      const email = emailField && emailField.value.trim() ? emailField.value.trim() : "Not provided";
+      const subject = "Prompt library improvement suggestion";
+      const body = [
+        "Prompt library improvement suggestion",
+        "",
+        `Name: ${name}`,
+        `Email: ${email}`,
+        "",
+        "Suggestion:",
+        suggestion,
+      ].join("\n");
+
+      if (status) {
+        status.textContent = "Opening your email app with the suggestion prefilled.";
+        status.classList.remove("is-error");
+        status.classList.add("is-ready");
+      }
+
+      window.location.href = `mailto:katrin@turunduskoolitus.ee?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  }
+
   document.querySelectorAll("[data-prompt-card]").forEach(initializePromptCard);
+  initializeSuggestionForm();
 })();

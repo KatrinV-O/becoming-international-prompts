@@ -426,6 +426,10 @@ h1 {
   min-width: 0;
 }
 
+.field--wide {
+  grid-column: 1 / -1;
+}
+
 .field label {
   display: block;
   margin-bottom: 7px;
@@ -554,6 +558,64 @@ details p {
   color: var(--ink-soft);
 }
 
+.section--suggestions {
+  padding-top: 0;
+}
+
+.suggestion-card {
+  display: grid;
+  grid-template-columns: 0.78fr 1fr;
+  gap: 34px;
+  border: 1px solid rgba(114, 9, 183, 0.16);
+  border-radius: var(--radius);
+  padding: 32px;
+  background:
+    linear-gradient(90deg, rgba(246, 238, 251, 0.92), rgba(255, 253, 247, 0.98)),
+    var(--surface-warm);
+  box-shadow: var(--shadow-md);
+}
+
+.suggestion-card__copy h2 {
+  margin: 0;
+  font-size: 34px;
+  line-height: 1.12;
+  letter-spacing: 0;
+}
+
+.suggestion-card__copy p:not(.eyebrow) {
+  max-width: 520px;
+  margin: 16px 0 0;
+  color: var(--ink-soft);
+}
+
+.suggestion-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 16px;
+}
+
+.suggestion-form .button,
+.form-note {
+  grid-column: 1 / -1;
+}
+
+.form-note {
+  margin: -4px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.form-note.is-error {
+  color: #9a3412;
+  font-weight: 800;
+}
+
+.form-note.is-ready {
+  color: var(--teal);
+  font-weight: 800;
+}
+
 .site-footer {
   display: flex;
   align-items: center;
@@ -603,6 +665,10 @@ details p {
   .section--faq {
     grid-template-columns: 1fr;
     gap: 18px;
+  }
+
+  .suggestion-card {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -673,7 +739,8 @@ details p {
   }
 
   .steps,
-  .variables-panel {
+  .variables-panel,
+  .suggestion-form {
     grid-template-columns: 1fr;
   }
 
@@ -683,8 +750,13 @@ details p {
 
   .prompt-card__header,
   .variables-panel,
-  .preview-panel {
+  .preview-panel,
+  .suggestion-card {
     padding: 22px;
+  }
+
+  .suggestion-card__copy h2 {
+    font-size: 29px;
   }
 
   .prompt-card h3 {
